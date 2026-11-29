@@ -116,10 +116,10 @@ for a reading add, the reading power must still pass.)
 This is also the concession that **Skip spherical equivalent** turns off,
 and the one Auto-tune's step 4 turns on.
 
-### After the gate: Dr. Rose's rules
+### After the gate: the dispensing rules
 
-A pair that passes the questions can still be turned away by Dr. Rose's
-dispensing rules. All three are on at the clinic standard (**Settings**):
+A pair that passes the questions can still be turned away by the
+dispensing rules (the old software's *Rose's Rules*). All three are on at the clinic standard (**Settings**):
 
 - **No over-plus.** For a farsighted (plus) eye, the lens may not be more
   plus than prescribed. When you asked for a reading add, the lens's add
